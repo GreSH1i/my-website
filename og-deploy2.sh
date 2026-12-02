@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# ophthalmology-group.online, грудень 2026: нові фото лікарів, новий лікар (Баранник),
+# ophthalmology-group.online, грудень 2026: нові фото лікарів, нові лікарі (Баранник, Березнюк, Семенко),
 # російську мову прибрано (старі адреси /ru/... ведуть на українські сторінки).
 set -euo pipefail
 RAW="https://raw.githubusercontent.com/GreSH1i/my-website/deploy"
 P=/var/www/oftam_center_dnipro_new; D="$P/dist"
-OK="55c5427852bd37447a21a6f8816bc868020d1906d77f5aaff11fdb92bc47da97 202a3f2f8e5cd933d05a5abba4ba89305c04092efc34aa34b759e25ba5c971e9"
-NEW="5c515cf218e82ea30e4184c33bbea1c9c2357069daabf852173dd3d3dc6c006f"
+OK="55c5427852bd37447a21a6f8816bc868020d1906d77f5aaff11fdb92bc47da97 202a3f2f8e5cd933d05a5abba4ba89305c04092efc34aa34b759e25ba5c971e9 5c515cf218e82ea30e4184c33bbea1c9c2357069daabf852173dd3d3dc6c006f"
+NEW="1d009877b606f6ea2ab6c0d30da98e1dd2dcbbaa095fb9196a9bfe5b7a320f46"
 [ -d "$D" ] && [ -f "$P/package.json" ] || { echo "!! Не знайдено $D. Нічого не змінено."; exit 1; }
 manifest() { python3 - "$1" <<'PY'
 import os,sys,hashlib
